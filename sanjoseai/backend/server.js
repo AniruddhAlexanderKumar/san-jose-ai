@@ -43,10 +43,12 @@ app.use('/admin', express.static(path.join(__dirname, 'admin')));
 const db = getDb();
 const existing = db.prepare('SELECT id FROM admin LIMIT 1').get();
 if (!existing) {
+  const password = process.env.ADMIN_DEFAULT_PASSWORD || require('crypto').randomBytes(9).toString('base64url');
   db.prepare('INSERT INTO admin (username, passwordHash) VALUES (?, ?)').run(
-    'admin', hashPassword('sjai2026')
+    'admin', hashPassword(password)
   );
-  console.log('Default admin created: admin / sjai2026');
+  console.log('Default admin created: admin / ' + password);
+  console.log('Save this password now - change it under Admin > Settings, it will not be shown again.');
 }
 
 app.get('*', (req, res) => {

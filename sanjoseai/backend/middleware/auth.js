@@ -1,7 +1,10 @@
 const jwt = require('jsonwebtoken');
 const crypto = require('crypto');
 
-const SECRET = 'sjai-admin-secret-2026';
+const SECRET = process.env.JWT_SECRET;
+if (!SECRET) {
+  throw new Error('JWT_SECRET is not set. Add it to backend/.env (see .env.example).');
+}
 const TOKEN_EXPIRY = '24h';
 
 function generateToken() {
