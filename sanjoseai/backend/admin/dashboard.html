@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - San Jose AI</title>
+  <link rel="icon" type="image/png" href="/images/sanjoseai-logo.png">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>San Jose AI</h2>
+        <span>Content Management</span>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <a href="#" data-section="dashboard" class="active">Dashboard</a>
+        <a href="#" data-section="team">Team Members</a>
+        <a href="#" data-section="events">Events</a>
+        <a href="#" data-section="blog">Blog Posts</a>
+        <a href="#" data-section="research">Research Papers</a>
+        <a href="#" data-section="books">Books</a>
+        <a href="#" data-section="apps">Apps</a>
+        <a href="#" data-section="stats">Impact Stats</a>
+        <a href="#" data-section="positions">Open Positions</a>
+        <a href="#" data-section="values">Core Values</a>
+        <a href="#" data-section="people" id="nav-people">People</a>
+        <a href="#" data-section="contacts" id="nav-contacts">Contact Messages</a>
+        <a href="#" data-section="newsletter" id="nav-newsletter">Newsletter</a>
+        <a href="#" data-section="settings">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="#" id="logout-link">Sign Out</a>
+      </div>
+    </aside>
+
+    <main class="main" id="main-content">
+      <div class="main-header">
+        <h1 id="section-title">Dashboard</h1>
+        <div class="main-header-actions" id="section-actions"></div>
+      </div>
+      <div id="section-content"></div>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title">Title</h2>
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
