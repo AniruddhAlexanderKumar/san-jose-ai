@@ -9,9 +9,11 @@ Static website + content-management backend for [sanjoseai.org](https://sanjosea
 
 ## Local development
 
+Requires **Node.js 22.x** (pinned via `engines` and `.nvmrc`; `node:sqlite` fallback needs 22.5+).
+
 ```sh
 npm install
-cp sanjoseai/backend/.env.example sanjoseai/backend/.env   # then fill in the values
+cp .env.example .env   # then fill in the values (or use sanjoseai/backend/.env)
 npm run dev
 ```
 
@@ -23,6 +25,7 @@ The site is served at `http://localhost:3456`, the admin panel at `http://localh
 1. Import the repository at [vercel.com/new](https://vercel.com/new) — no extra configuration is
    needed. `vercel.json` builds the static site into `public/` and routes every `/api/*` request to
    the serverless function in `api/index.js`, which wraps the same Express app used locally.
+   Set **Root Directory** to the repository root (leave it empty) and **Node.js Version** to `22.x`.
 2. In **Project Settings → Environment Variables**, add:
 
    | Variable | Required | Purpose |
@@ -34,6 +37,13 @@ The site is served at `http://localhost:3456`, the admin panel at `http://localh
    | `DB_PATH` | no | Override the SQLite database file location (defaults to `backend/data.db` locally, `/tmp/data.db` on Vercel) |
 
 3. Deploy. The public site, `/admin` panel, and `/api/*` endpoints all run on the same origin.
+
+## Database drivers
+
+`better-sqlite3` (native module) is an **optional** dependency so `npm install` can never fail the
+build because of it. If its native binary is unavailable at runtime, the backend automatically
+falls back to the built-in `node:sqlite` module (Node 22.5+). A build log line such as
+`npm warn ... optional dependency failed` is harmless — the site runs on the fallback driver.
 
 ## Notes on persistence
 

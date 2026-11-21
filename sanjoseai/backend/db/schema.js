@@ -1,7 +1,17 @@
-const Database = require('better-sqlite3');
 const path = require('path');
 
 let db;
+
+// better-sqlite3 is listed as an optional dependency because it ships a native
+// binary that must compile/download at install time. If it is unavailable
+// (e.g. its install step failed on a restricted build host), fall back to the
+// built-in node:sqlite module (Node.js 22.5+) so the API still works.
+let BetterSqlite3 = null;
+try {
+  BetterSqlite3 = require('better-sqlite3');
+} catch {
+  // Native driver missing — use the node:sqlite fallback below.
+}
 
 function resolveDbPath() {
   if (process.env.DB_PATH) return process.env.DB_PATH;
@@ -11,11 +21,49 @@ function resolveDbPath() {
   return path.join(__dirname, '..', 'data.db');
 }
 
+function openDatabase(dbPath) {
+  if (BetterSqlite3) {
+    const handle = new BetterSqlite3(dbPath);
+    handle.pragma('journal_mode = WAL');
+    handle.pragma('foreign_keys = ON');
+    return handle;
+  }
+
+  let DatabaseSync;
+  try {
+    ({ DatabaseSync } = require('node:sqlite'));
+  } catch {
+    throw new Error(
+      'No SQLite driver available: better-sqlite3 could not be loaded and ' +
+      "this Node.js version has no built-in node:sqlite module (requires 22.5+). " +
+      'Upgrade Node.js or reinstall dependencies to build better-sqlite3.'
+    );
+  }
+  const handle = new DatabaseSync(dbPath);
+  handle.exec('PRAGMA journal_mode = WAL');
+  handle.exec('PRAGMA foreign_keys = ON');
+  // Minimal better-sqlite3-compatible surface used by this app:
+  // db.pragma(str) and stmt.run(...) -> { changes, lastInsertRowid } numbers.
+  handle.pragma = (str) => handle.exec('PRAGMA ' + str);
+  const prepare = handle.prepare.bind(handle);
+  handle.prepare = (sql) => {
+    const stmt = prepare(sql);
+    const run = stmt.run.bind(stmt);
+    stmt.run = (...params) => {
+      const result = run(...params);
+      return {
+        changes: Number(result.changes),
+        lastInsertRowid: Number(result.lastInsertRowid),
+      };
+    };
+    return stmt;
+  };
+  return handle;
+}
+
 function getDb() {
   if (!db) {
-    db = new Database(resolveDbPath());
-    db.pragma('journal_mode = WAL');
-    db.pragma('foreign_keys = ON');
+    db = openDatabase(resolveDbPath());
     initTables();
   }
   return db;
