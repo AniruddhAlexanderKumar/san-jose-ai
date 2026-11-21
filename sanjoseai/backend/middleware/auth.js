@@ -1,19 +1,26 @@
 const jwt = require('jsonwebtoken');
 const crypto = require('crypto');
 
-const SECRET = process.env.JWT_SECRET;
-if (!SECRET) {
-  throw new Error('JWT_SECRET is not set. Add it to backend/.env (see .env.example).');
+// Resolved lazily so a missing JWT_SECRET only affects auth endpoints
+// (not the whole site, e.g. on a serverless host where env vars are optional).
+function getSecret() {
+  const secret = process.env.JWT_SECRET;
+  if (!secret) {
+    throw new Error(
+      'JWT_SECRET is not set. Add it to backend/.env (see .env.example) or to your deployment environment variables (e.g. Vercel Project Settings → Environment Variables).'
+    );
+  }
+  return secret;
 }
 const TOKEN_EXPIRY = '24h';
 
 function generateToken() {
-  return jwt.sign({ role: 'admin' }, SECRET, { expiresIn: TOKEN_EXPIRY });
+  return jwt.sign({ role: 'admin' }, getSecret(), { expiresIn: TOKEN_EXPIRY });
 }
 
 function verifyToken(token) {
   try {
-    return jwt.verify(token, SECRET);
+    return jwt.verify(token, getSecret());
   } catch {
     return null;
   }
@@ -37,4 +44,4 @@ function requireAuth(req, res, next) {
   next();
 }
 
-module.exports = { generateToken, verifyToken, hashPassword, requireAuth, SECRET };
+module.exports = { generateToken, verifyToken, hashPassword, requireAuth, getSecret };

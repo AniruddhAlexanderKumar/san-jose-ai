@@ -1,0 +1,19 @@
+{
+  "name": "sanjoseai-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "San Jose AI website: static front-end + CMS/agent backend, deployable to Vercel",
+  "scripts": {
+    "build": "node scripts/vercel-build.js",
+    "dev": "node sanjoseai/backend/server.js",
+    "start": "node sanjoseai/backend/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "sharp": "^0.35.3"
+  }
+}

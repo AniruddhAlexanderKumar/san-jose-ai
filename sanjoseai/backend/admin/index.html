@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Login - San Jose AI</title>
   <link rel="icon" type="image/png" href="/images/sanjoseai-logo.png">
-  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="/admin/css/admin.css">
 </head>
 <body class="login-page">
   <div class="login-container">
     <div class="login-card">
       <div class="login-header">
-        <img src="../../images/sanjoseai-logo.png" alt="San Jose AI" width="48" height="48">
+        <img src="/images/sanjoseai-logo.png" alt="San Jose AI" width="48" height="48">
         <h1>San Jose AI</h1>
         <p>Content Management</p>
       </div>
@@ -48,7 +48,7 @@
         }
         const data = await res.json();
         sessionStorage.setItem('adminToken', data.token);
-        window.location.href = 'dashboard.html';
+        window.location.href = '/admin/dashboard.html';
       } catch (err) {
         errorEl.textContent = 'Connection error';
       }

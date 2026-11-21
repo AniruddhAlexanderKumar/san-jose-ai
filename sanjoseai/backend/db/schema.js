@@ -3,9 +3,17 @@ const path = require('path');
 
 let db;
 
+function resolveDbPath() {
+  if (process.env.DB_PATH) return process.env.DB_PATH;
+  // Vercel (and other serverless hosts) only allow writes to /tmp,
+  // and the filesystem is ephemeral — see README for persistence options.
+  if (process.env.VERCEL) return '/tmp/data.db';
+  return path.join(__dirname, '..', 'data.db');
+}
+
 function getDb() {
   if (!db) {
-    db = new Database(path.join(__dirname, '..', 'data.db'));
+    db = new Database(resolveDbPath());
     db.pragma('journal_mode = WAL');
     db.pragma('foreign_keys = ON');
     initTables();

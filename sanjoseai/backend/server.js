@@ -1,4 +1,6 @@
 require('dotenv').config();
+// Also load backend/.env when the server is started from the repo root.
+require('dotenv').config({ path: require('path').join(__dirname, '.env') });
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
@@ -53,15 +55,25 @@ if (!existing) {
 
 app.get('*', (req, res) => {
   const publicPath = path.join(__dirname, '..');
-  const filePath = path.join(publicPath, req.path === '/' ? 'index.html' : req.path);
-  res.sendFile(filePath, err => {
+  const relPath = req.path === '/' ? 'index.html' : req.path.replace(/^\/+/, '');
+  // Never expose backend sources, .env, or the database over HTTP
+  // (the admin panel is served above from /admin, not /backend/admin).
+  if (relPath === 'backend' || relPath.startsWith('backend/')) {
+    return res.status(404).json({ error: 'Not found' });
+  }
+  res.sendFile(relPath, { root: publicPath }, err => {
     if (err) {
       res.status(404).json({ error: 'Not found' });
     }
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`San Jose AI backend running at http://localhost:${PORT}`);
-  console.log(`Admin panel at http://localhost:${PORT}/admin`);
-});
+// Exported for the Vercel serverless entry point (api/index.js).
+module.exports = app;
+
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`San Jose AI backend running at http://localhost:${PORT}`);
+    console.log(`Admin panel at http://localhost:${PORT}/admin`);
+  });
+}

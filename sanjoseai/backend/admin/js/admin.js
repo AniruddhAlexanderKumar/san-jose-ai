@@ -9,7 +9,7 @@ async function api(url, options = {}) {
   const token = getToken();
   if (token) headers['Authorization'] = `Bearer ${token}`;
   const res = await fetch(url, { ...options, headers });
-  if (res.status === 401) { sessionStorage.removeItem(TOKEN_KEY); window.location.href = 'index.html'; return; }
+  if (res.status === 401) { sessionStorage.removeItem(TOKEN_KEY); window.location.href = '/admin/index.html'; return; }
   const data = await res.json();
   if (!res.ok) throw new Error(data.error || 'Request failed');
   return data;
@@ -40,7 +40,7 @@ document.getElementById('modal-overlay').addEventListener('click', (e) => {
 
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
-if (!getToken()) { window.location.href = 'index.html'; }
+if (!getToken()) { window.location.href = '/admin/index.html'; }
 
 const SECTIONS = {
   dashboard: { title: 'Dashboard', render: renderDashboard },
@@ -70,7 +70,7 @@ document.getElementById('sidebar-nav').addEventListener('click', (e) => {
 document.getElementById('logout-link')?.addEventListener('click', (e) => {
   e.preventDefault();
   sessionStorage.removeItem(TOKEN_KEY);
-  window.location.href = 'index.html';
+  window.location.href = '/admin/index.html';
 });
 
 function switchSection(section) {
