@@ -34,7 +34,7 @@
     }
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
 
@@ -50,7 +50,7 @@
           <li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
           <li class="nav-item"><a class="nav-link" href="apps.html">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="join-us.html">Get involved</a></li>
+          <li class="nav-item"><a class="nav-link" href="team.html">Our team</a></li>
         </ul>
       </nav>
       <div class="header-tools">
@@ -116,42 +116,21 @@
       <div class="container home-hero-inner">
         <div class="home-hero-copy">
           <p class="eyebrow">501(c)(3) nonprofit · San Jose, California</p>
-          <h1 id="hero-title">AI belongs in <em>every classroom.</em></h1>
-          <p class="home-hero-lede">We connect young people with artificial intelligence through hands-on learning, original research, mentorship, and tools they can use in the real world.</p>
+          <h1 id="hero-title">AI education for students.</h1>
+          <p class="home-hero-lede">We help young people learn about AI through hands-on programs, mentorship, research, and practical tools.</p>
           <div class="home-hero-actions">
-            <a class="btn btn-primary btn-lg" href="programs.html">Explore programs <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="research.html">See our research</a>
+            <a class="btn btn-primary btn-lg" href="programs.html">Explore programs</a>
+            <a class="text-link" href="#our-work">See what we do</a>
           </div>
         </div>
-        <div class="hero-visual" aria-label="A visualization of ideas connecting through research and learning">
-          <div class="visual-topline"><span>Learning in public</span><span>37°20′N</span></div>
-          <svg class="signal-graphic" viewBox="0 0 400 250" role="img" aria-labelledby="signal-title">
-            <title id="signal-title">A network of connected research and learning nodes</title>
-            <g fill="none">
-              <line x1="54" y1="174" x2="127" y2="99"></line>
-              <line x1="127" y1="99" x2="211" y2="137"></line>
-              <line x1="211" y1="137" x2="302" y2="74"></line>
-              <line x1="211" y1="137" x2="323" y2="191"></line>
-              <line x1="127" y1="99" x2="174" y2="42"></line>
-              <line x1="174" y1="42" x2="302" y2="74"></line>
-              <line x1="54" y1="174" x2="155" y2="207"></line>
-              <line x1="155" y1="207" x2="211" y2="137"></line>
-              <line x1="302" y1="74" x2="352" y2="129"></line>
-              <line x1="352" y1="129" x2="323" y2="191"></line>
-            </g>
-            <g>
-              <circle cx="54" cy="174" r="5"></circle>
-              <circle cx="127" cy="99" r="7"></circle>
-              <circle cx="174" cy="42" r="4"></circle>
-              <circle cx="211" cy="137" r="10"></circle>
-              <circle cx="302" cy="74" r="6"></circle>
-              <circle cx="352" cy="129" r="4"></circle>
-              <circle cx="323" cy="191" r="7"></circle>
-              <circle cx="155" cy="207" r="5"></circle>
-            </g>
-          </svg>
-          <div class="visual-caption"><span>Education<br>Research<br>Technology</span><strong>Knowledge is more powerful when it is shared.</strong></div>
-        </div>
+        <aside class="home-work" aria-labelledby="home-work-title">
+          <h2 class="home-work-heading" id="home-work-title">What we do</h2>
+          <ul class="home-work-list">
+            <li><a href="programs.html"><span><strong>Education</strong><small>Programs and mentorship.</small></span><span class="home-work-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="research.html"><span><strong>Research</strong><small>AI and human-centered technology.</small></span><span class="home-work-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="apps.html"><span><strong>Tools</strong><small>Resources for learning and practice.</small></span><span class="home-work-arrow" aria-hidden="true">→</span></a></li>
+          </ul>
+        </aside>
       </div>
     </section>
 
@@ -167,27 +146,27 @@
       </div>
     </section>
 
-    <section class="home-section home-section--white" aria-labelledby="projects-title">
+    <section class="home-section home-section--white" id="our-work" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-heading">
-          <div><p class="section-kicker">Built for people, not demos</p><h2 id="projects-title">Tools that put learning into practice.</h2></div>
-          <p>We build and share practical technology alongside our education work. Start with a platform, then explore how it was made.</p>
+          <div><p class="section-kicker">Projects and tools</p><h2 id="projects-title">Tools for learning and practice.</h2></div>
+          <p>We build and share practical technology alongside our education programs.</p>
         </div>
         <div class="project-list">
           <article class="project-row">
-            <span class="project-index">01 / EDUCATION</span>
+            <span class="project-index">Education</span>
             <h3>OlympiadOS</h3>
             <p>A free platform for students to practice math and science problems, track progress, and build confidence through regular study.</p>
             <a class="text-link" href="https://olympiados.tech/" target="_blank" rel="noopener noreferrer">Open OlympiadOS</a>
           </article>
           <article class="project-row">
-            <span class="project-index">02 / CHESS</span>
+            <span class="project-index">Chess</span>
             <h3>ChessAnalysis.tech</h3>
             <p>An online chess analysis tool that helps players review positions and learn from their games.</p>
             <a class="text-link" href="https://chessanalysis.tech/" target="_blank" rel="noopener noreferrer">Open ChessAnalysis</a>
           </article>
           <article class="project-row">
-            <span class="project-index">03 / LEARNING</span>
+            <span class="project-index">Books</span>
             <h3>Books for curious minds</h3>
             <p>Story-led introductions to artificial intelligence, including the Tessa books on chatbots and thinking machines.</p>
             <a class="text-link" href="books.html">Browse the books</a>
@@ -199,8 +178,8 @@
     <section class="home-section" aria-labelledby="research-title">
       <div class="container research-feature">
         <div class="research-aside">
-          <p class="section-kicker">Ideas, tested</p>
-          <h2 id="research-title">Research connected to the world outside the lab.</h2>
+          <p class="section-kicker">Research</p>
+          <h2 id="research-title">Research in AI and human-centered technology.</h2>
           <p>Our work spans computer vision, language, geolocation, and human-centered technology. Read the publications and project details.</p>
           <a class="text-link" href="research.html">Explore all research</a>
         </div>
@@ -224,15 +203,15 @@
     <section class="home-section home-section--white" aria-labelledby="pathways-title">
       <div class="container">
         <div class="section-heading">
-          <div><p class="section-kicker">Find your starting point</p><h2 id="pathways-title">There’s a place for you here.</h2></div>
-          <p>Whether you want to learn, teach, research, or lend a hand, go straight to the next step that fits.</p>
+          <div><p class="section-kicker">Get involved</p><h2 id="pathways-title">Who we work with.</h2></div>
+          <p>Explore ways to learn, teach, research, volunteer, or collaborate with San Jose AI.</p>
         </div>
         <div class="pathway-grid">
-          <a class="pathway" href="programs.html"><span class="pathway-label">01 / Learn</span><h3>Students</h3><p>Find programs, practice, and upcoming sessions.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
-          <a class="pathway" href="programs.html"><span class="pathway-label">02 / Teach</span><h3>Educators</h3><p>Explore learning resources and ways to collaborate.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
-          <a class="pathway" href="research.html"><span class="pathway-label">03 / Explore</span><h3>Researchers</h3><p>Read our work and find areas of shared interest.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
-          <a class="pathway" href="join-us.html"><span class="pathway-label">04 / Contribute</span><h3>Volunteers</h3><p>See current opportunities to support our programs.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
-          <a class="pathway" href="contact.html"><span class="pathway-label">05 / Connect</span><h3>Partners</h3><p>Start a conversation about working together.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
+          <a class="pathway" href="programs.html"><h3>Students</h3><p>Find programs, practice, and upcoming sessions.</p><span class="pathway-arrow" aria-hidden="true">→</span></a>
+          <a class="pathway" href="programs.html"><h3>Educators</h3><p>Explore learning resources and ways to collaborate.</p><span class="pathway-arrow" aria-hidden="true">→</span></a>
+          <a class="pathway" href="research.html"><h3>Researchers</h3><p>Read our work and find areas of shared interest.</p><span class="pathway-arrow" aria-hidden="true">→</span></a>
+          <a class="pathway" href="join-us.html"><h3>Volunteers</h3><p>See current opportunities to support our programs.</p><span class="pathway-arrow" aria-hidden="true">→</span></a>
+          <a class="pathway" href="contact.html"><h3>Partners</h3><p>Start a conversation about working together.</p><span class="pathway-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -240,16 +219,16 @@
     <section class="home-section" aria-labelledby="story-title">
       <div class="container story-layout">
         <div>
-          <p class="section-kicker">What guides the work</p>
-          <h2 id="story-title">Technology should expand who gets to participate.</h2>
+          <p class="section-kicker">About us</p>
+          <h2 id="story-title">AI should be accessible to everyone.</h2>
           <p>San Jose AI is a nonprofit dedicated to inspiring and educating students in artificial intelligence and machine learning. We pair accessible programs with mentorship, research, and tools that make room for curiosity and practical problem-solving.</p>
           <p>Our approach brings AI into conversation with subjects like science, mathematics, and chess—helping students connect new ideas to things they already care about.</p>
           <a class="text-link" href="about.html">Read our story</a>
         </div>
         <ol class="story-principles">
-          <li><span>01</span><strong>Make learning accessible.</strong></li>
-          <li><span>02</span><strong>Build with curiosity and care.</strong></li>
-          <li><span>03</span><strong>Share what we learn.</strong></li>
+          <li><strong>Make learning accessible.</strong></li>
+          <li><strong>Build with curiosity and care.</strong></li>
+          <li><strong>Share what we learn.</strong></li>
         </ol>
       </div>
     </section>
@@ -257,7 +236,7 @@
     <section class="home-section home-section--white" aria-labelledby="leadership-title">
       <div class="container">
         <div class="section-heading">
-          <div><p class="section-kicker">People behind the work</p><h2 id="leadership-title">A student-led community of learners and mentors.</h2></div>
+          <div><p class="section-kicker">Our team</p><h2 id="leadership-title">Meet the people behind San Jose AI.</h2></div>
           <p>Meet a few of the people guiding our programs. Visit the team page for more biographies and leadership roles.</p>
         </div>
         <div class="leaders-grid">
@@ -284,8 +263,8 @@
     <section class="home-section" aria-labelledby="next-step-title">
       <div class="container">
         <div class="home-cta">
-          <p class="section-kicker">Learn · collaborate · contribute</p>
-          <h2 id="next-step-title">Help make AI learning more open.</h2>
+          <p class="section-kicker">Get involved</p>
+          <h2 id="next-step-title">Help students learn and build with AI.</h2>
           <p>Join a program, volunteer your time, or get in touch about a collaboration. We’ll help you find the right next step.</p>
           <div class="home-hero-actions">
             <a class="btn btn-primary btn-lg" href="join-us.html">Get involved <span aria-hidden="true">→</span></a>
