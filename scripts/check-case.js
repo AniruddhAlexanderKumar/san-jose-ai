@@ -11,7 +11,7 @@ const files = new Set();
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p);
-    else files.add(path.relative(root, p));
+    else files.add(path.relative(root, p).split(path.sep).join('/'));
   }
 })(root);
 

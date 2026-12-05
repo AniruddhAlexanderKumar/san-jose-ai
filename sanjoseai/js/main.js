@@ -13,6 +13,9 @@
   const searchOverlay = doc.querySelector('.search-overlay');
   const searchClose = doc.querySelector('.search-close');
   const searchInput = doc.querySelector('#search-input');
+  const searchForm = doc.querySelector('.search-form');
+  const searchQuickLinks = doc.querySelector('.search-quick-links ul');
+  const searchQuickLinksTitle = doc.querySelector('.search-quick-links h3');
   const navToggle = doc.querySelector('.nav-toggle');
   const mobileNav = doc.querySelector('.mobile-nav');
   const mobileOverlay = doc.querySelector('.mobile-nav-overlay');
@@ -138,17 +141,69 @@
 
   /* ===== SEARCH OVERLAY ===== */
   if (searchTriggers.length && searchOverlay && searchClose) {
+    const searchPages = [
+      { title: 'Programs', href: 'programs.html', terms: 'students machine learning education science bowl courses' },
+      { title: 'Upcoming events', href: 'upcoming-events.html', terms: 'events sessions register' },
+      { title: 'Ongoing events', href: 'ongoing-events.html', terms: 'events current coaching' },
+      { title: 'Past events', href: 'past-events.html', terms: 'events archive previous' },
+      { title: 'Research', href: 'research.html', terms: 'papers publications computer vision language geolocation' },
+      { title: 'Projects and tools', href: 'apps.html', terms: 'olympiados chessanalysis apps technology' },
+      { title: 'About San Jose AI', href: 'about.html', terms: 'organization nonprofit mission' },
+      { title: 'Our team', href: 'team.html', terms: 'leadership people mentors' },
+      { title: 'Get involved', href: 'join-us.html', terms: 'volunteer hiring contribute' },
+      { title: 'Books', href: 'books.html', terms: 'tessa chatbot thinking machine publications' },
+      { title: 'AI journal', href: 'blog-ai.html', terms: 'articles artificial intelligence' },
+      { title: 'Quantum journal', href: 'blog-quantum.html', terms: 'articles quantum computing' },
+      { title: 'Contact', href: 'contact.html', terms: 'email connect contact us' }
+    ];
+    const defaultQuickLinks = searchQuickLinks ? Array.from(searchQuickLinks.querySelectorAll('a')).map(function(link) {
+      return { title: link.textContent, href: link.getAttribute('href') };
+    }) : [];
+    let searchTriggerToRestore = null;
+    let searchFocusTrapInstalled = false;
+    function renderSearchLinks(links) {
+      if (!searchQuickLinks) return;
+      while (searchQuickLinks.firstChild) searchQuickLinks.removeChild(searchQuickLinks.firstChild);
+      links.forEach(function(link) {
+        const item = doc.createElement('li');
+        const anchor = doc.createElement('a');
+        anchor.href = link.href;
+        anchor.textContent = link.title;
+        item.appendChild(anchor);
+        searchQuickLinks.appendChild(item);
+      });
+    }
     function openSearch() {
+      searchTriggerToRestore = doc.activeElement;
+      if (!searchFocusTrapInstalled) {
+        trapFocus(searchOverlay);
+        searchFocusTrapInstalled = true;
+      }
       searchOverlay.classList.add('open');
       body.style.overflow = 'hidden';
       if (searchInput) { searchInput.value = ''; setTimeout(function() { searchInput.focus(); }, 100); }
+      if (searchQuickLinksTitle) searchQuickLinksTitle.textContent = 'Quick links';
+      renderSearchLinks(defaultQuickLinks);
     }
     function closeSearch() {
       searchOverlay.classList.remove('open');
       body.style.overflow = '';
+      if (searchTriggerToRestore && searchTriggerToRestore.focus) searchTriggerToRestore.focus();
     }
     searchTriggers.forEach(function(t) { t.addEventListener('click', openSearch); });
     searchClose.addEventListener('click', closeSearch);
+    if (searchForm && searchInput) {
+      searchForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const query = searchInput.value.trim().toLowerCase();
+        if (!query || !searchQuickLinks) return;
+        const matches = searchPages.filter(function(page) {
+          return (page.title + ' ' + page.terms).toLowerCase().includes(query);
+        });
+        if (searchQuickLinksTitle) searchQuickLinksTitle.textContent = matches.length ? 'Search results' : 'No results found';
+        renderSearchLinks(matches);
+      });
+    }
     searchOverlay.addEventListener('click', function(e) {
       if (e.target === searchOverlay) closeSearch();
     });

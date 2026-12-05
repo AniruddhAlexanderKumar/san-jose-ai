@@ -1,33 +1,373 @@
-<!DOCTYPE html><html lang="en"><head>  <meta charset="UTF-8">  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>San Jose AI - Making AI Accessible and Beneficial for Everyone</title>  <meta name="description" content="San Jose AI is a 501(c)(3) nonprofit making AI education accessible. Free ML programs, research, books, apps (OlympiadOS 11K+ students), and youth STEM initiatives.">  <meta name="keywords" content="AI, Artificial Intelligence, Machine Learning, San Jose, Education, Non-profit, STEM, Youth, OlympiadOS, ChessAnalysis">  <meta name="author" content="San Jose AI">  <meta name="robots" content="index, follow">  <link rel="canonical" href="https://sanjoseai.org/">    <!-- Open Graph -->  <meta property="og:type" content="website">  <meta property="og:title" content="San Jose AI - Making AI Accessible and Beneficial for Everyone">  <meta property="og:description" content="A 501(c)(3) nonprofit dedicated to inspiring and educating students in AI and Machine Learning through free programs, books, and apps.">  <meta property="og:url" content="https://sanjoseai.org/">  <meta property="og:image" content="https://sanjoseai.org/images/sanjoseai-logo.png">  <meta property="og:site_name" content="San Jose AI">  <meta property="og:locale" content="en_US">  <!-- Twitter Card -->  <meta name="twitter:card" content="summary_large_image">  <meta name="twitter:title" content="San Jose AI - Making AI Accessible and Beneficial for Everyone">  <meta name="twitter:description" content="A 501(c)(3) nonprofit dedicated to inspiring and educating students in AI and Machine Learning through free programs, books, and apps.">  <meta name="twitter:image" content="https://sanjoseai.org/images/sanjoseai-logo.png">  <!-- JSON-LD Structured Data -->  <script type="application/ld+json">  {    "@context": "https://schema.org",    "@type": "NGO",    "name": "San Jose AI",    "alternateName": "SanJoseAI",    "url": "https://sanjoseai.org/",    "logo": "https://sanjoseai.org/images/sanjoseai-logo.png",    "description": "Making AI accessible and beneficial for everyone. A 501(c)(3) nonprofit inspiring the next generation of AI leaders.",    "foundingDate": "2023",    "taxID": "501(c)(3)",    "email": "sanjoseai@gmail.com",    "sameAs": [      "https://www.youtube.com/@SanJoseAI",      "https://olympiados.tech/",      "https://chessanalysis.tech/"    ],    "address": {      "@type": "PostalAddress",      "addressLocality": "San Jose",      "addressRegion": "CA",      "addressCountry": "US"    }  }  </script>  <link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">  <link rel="stylesheet" href="css/styles.css">  <link rel="stylesheet" href="css/agent.css">  <link rel="icon" type="image/png" href="images/sanjoseai-logo.png">  <link rel="apple-touch-icon" href="images/sanjoseai-logo.png"></head><body>  <a href="#main-content" class="skip-link">Skip to main content</a>  <!-- Scroll progress bar -->  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>  <header class="site-header" role="banner">    <div class="header-inner">      <a href="index.html" class="site-logo" aria-label="San Jose AI - Home">        <img src="images/sanjoseai-logo.png" alt="San Jose AI" class="logo-img" width="40" height="40">        <span class="logo-text">San Jose AI</span>      </a>      <nav class="primary-nav" role="navigation" aria-label="Main navigation">        <ul class="nav-list">          <li class="nav-item"><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>          <li class="nav-item has-dropdown">            <a href="programs.html" class="nav-link">              Programs              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>            </a>            <div class="dropdown">              <div class="dropdown-col">                <ul>                  <li><a href="programs.html">All Programs</a></li>                  <li><a href="upcoming-events.html">Upcoming Events</a></li>                  <li><a href="ongoing-events.html">Ongoing Events</a></li>                  <li><a href="past-events.html">Past Events</a></li>                </ul>              </div>            </div>          </li>          <li class="nav-item has-dropdown">            <a href="blog-ai.html" class="nav-link">              Blogs              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>            </a>            <div class="dropdown">              <div class="dropdown-col">                <ul>                  <li><a href="blog-ai.html">Latest in AI World</a></li>                  <li><a href="blog-quantum.html">Quantum Computing</a></li>                </ul>              </div>            </div>          </li>          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>        </ul>      </nav>      <div class="header-tools">        <a href="join-us.html" class="btn btn-sm btn-primary header-cta">Join Us</a>        <button class="search-trigger" aria-label="Search">          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>        </button>        <button class="menu-trigger" aria-label="Open menu" data-toggle="mega-menu">          <span class="menu-icon"></span>          <span class="menu-trigger-label">Menu</span>        </button>        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">            <line x1="3" y1="12" x2="21" y2="12"></line>            <line x1="3" y1="6" x2="21" y2="6"></line>            <line x1="3" y1="18" x2="21" y2="18"></line>          </svg>        </button>      </div>    </div>  </header>  <!-- Mobile navigation panel -->  <div class="mobile-nav-overlay" aria-hidden="true"></div>  <nav class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobile navigation">
-    <div class="mobile-nav-header">
-      <a href="index.html" class="site-logo" aria-label="San Jose AI - Home">
-        <img src="images/sanjoseai-logo.png" alt="San Jose AI" class="logo-img" width="36" height="36">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>San Jose AI — AI education, research, and tools for all</title>
+  <meta name="description" content="San Jose AI is a 501(c)(3) nonprofit connecting students with artificial intelligence through education programs, research, mentorship, and open tools.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sanjoseai.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="San Jose AI — AI education, research, and tools for all">
+  <meta property="og:description" content="A nonprofit making artificial intelligence accessible through education, research, mentorship, and real-world tools.">
+  <meta property="og:url" content="https://sanjoseai.org/">
+  <meta property="og:image" content="https://sanjoseai.org/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/agent.css">
+  <link rel="stylesheet" href="css/institutional.css">
+  <link rel="icon" type="image/png" href="images/sanjoseai-logo.png">
+  <link rel="apple-touch-icon" href="images/sanjoseai-logo.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NGO",
+      "name": "San Jose AI",
+      "url": "https://sanjoseai.org/",
+      "logo": "https://sanjoseai.org/images/sanjoseai-logo.png",
+      "email": "sanjoseai@gmail.com",
+      "nonprofitStatus": "Nonprofit501c3",
+      "sameAs": ["https://www.youtube.com/@SanJoseAI"]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="San Jose AI home">
+        <img class="logo-img" src="images/sanjoseai-logo.png" alt="" width="40" height="40">
         <span class="logo-text">San Jose AI</span>
       </a>
-      <button class="mobile-nav-close" aria-label="Close navigation menu">&times;</button>
-    </div>    <ul class="mobile-nav-list">      <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link">Home</a></li>      <li class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">About Us</a></li>      <li class="mobile-nav-item"><a href="team.html" class="mobile-nav-link">Meet Our Team</a></li>      <li class="mobile-nav-item"><a href="research.html" class="mobile-nav-link">Research Work</a></li>      <li class="mobile-nav-item"><a href="books.html" class="mobile-nav-link">Books</a></li>      <li class="mobile-nav-item"><a href="apps.html" class="mobile-nav-link">App &amp; Website Development</a></li>      <li class="mobile-nav-item">        <a href="programs.html" class="mobile-nav-link" aria-haspopup="true" aria-expanded="false">          Programs          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>        </a>        <ul class="mobile-dropdown">          <li><a href="upcoming-events.html" class="mobile-dropdown-link">Upcoming Events</a></li>          <li><a href="ongoing-events.html" class="mobile-dropdown-link">Ongoing Events</a></li>          <li><a href="past-events.html" class="mobile-dropdown-link">Past Events</a></li>        </ul>      </li>      <li class="mobile-nav-item">        <a href="blog-ai.html" class="mobile-nav-link" aria-haspopup="true" aria-expanded="false">          Blogs          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>        </a>        <ul class="mobile-dropdown">          <li><a href="blog-ai.html" class="mobile-dropdown-link">Latest in AI World</a></li>          <li><a href="blog-quantum.html" class="mobile-dropdown-link">Quantum Computing</a></li>        </ul>      </li>      <li class="mobile-nav-item"><a href="join-us.html" class="mobile-nav-link">Join Us</a></li>      <li class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link">Contact</a></li>    </ul>  </nav>  <!-- Mega Menu Overlay -->  <div class="mega-menu" id="mega-menu" role="dialog" aria-label="Site navigation" aria-modal="true">    <div class="mega-menu-inner">      <div class="mega-menu-header">        <a href="index.html" class="site-logo">          <img src="images/sanjoseai-logo.png" alt="San Jose AI" width="40" height="40">          <span class="logo-text">San Jose AI</span>        </a>        <button class="menu-close" aria-label="Close menu">&times;</button>      </div>      <nav class="mega-nav" aria-label="Mega menu">        <ul class="mega-nav-grid">          <li class="mega-col">            <h3>Our Organization</h3>            <ul>              <li><a href="about.html">About Us</a></li>              <li><a href="team.html">Meet Our Team</a></li>              <li><a href="research.html">Research Work</a></li>            </ul>          </li>          <li class="mega-col">            <h3>Resources</h3>            <ul>              <li><a href="books.html">Books</a></li>              <li><a href="apps.html">App &amp; Website Development</a></li>              <li><a href="blog-ai.html">Latest in AI World</a></li>              <li><a href="blog-quantum.html">Quantum Computing</a></li>            </ul>          </li>          <li class="mega-col">            <h3>Programs</h3>            <ul>              <li><a href="programs.html">All Programs</a></li>              <li><a href="upcoming-events.html">Upcoming Events</a></li>              <li><a href="ongoing-events.html">Ongoing Events</a></li>              <li><a href="past-events.html">Past Events</a></li>            </ul>          </li>          <li class="mega-col">            <h3>Connect</h3>            <ul>              <li><a href="join-us.html">Join Us</a></li>              <li><a href="contact.html">Contact</a></li>              <li><a href="https://www.youtube.com/@SanJoseAI" target="_blank" rel="noopener noreferrer">YouTube</a></li>            </ul>          </li>        </ul>      </nav>      <div class="mega-menu-footer">
-        <p>&copy; San Jose AI &mdash; 501(c)(3) Nonprofit</p>
-        <div class="mega-social">
-          <a href="https://www.youtube.com/@SanJoseAI" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.186a3.166 3.166 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.166 3.166 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.166 3.166 0 0 0 2.122 2.136C4.495 20.455 12 20.455 12 20.455s7.505 0 9.377-.505a3.166 3.166 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12 9.545 15.568z"/></svg>
-          </a>
-          <a href="mailto:sanjoseai@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-          </a>
-        </div>
-      </div>    </div>  </div>  <div class="search-overlay" id="search-overlay" role="dialog" aria-label="Search" aria-modal="true">    <div class="search-overlay-inner">      <button class="search-close" aria-label="Close search">&times;</button>      <form class="search-form" action="/search.html" method="get" role="search">        <label for="search-input" class="visually-hidden">Search the site</label>        <input type="search" id="search-input" name="q" placeholder="What are you looking for?" autocomplete="off">        <button type="submit" class="search-submit">Search</button>      </form>      <div class="search-quick-links">        <h3>Quick Links</h3>        <ul>          <li><a href="about.html">About Us</a></li>          <li><a href="programs.html">Programs</a></li>          <li><a href="join-us.html">Join Us</a></li>          <li><a href="contact.html">Contact</a></li>        </ul>      </div>    </div>  </div>  <main id="main-content" role="main">    <!-- HERO -->    <section class="hero" aria-labelledby="hero-title">      <div class="container">        <div class="hero-inner">          <div class="hero-content">            <span class="hero-badge">501(c)(3) Nonprofit Organization</span>            <h1 id="hero-title" class="hero-title">Making AI <span class="highlight">Accessible</span> and Beneficial for Everyone</h1>            <p class="hero-subtitle">San Jose AI is a registered non-profit dedicated to inspiring and educating students in Artificial Intelligence and Machine Learning through free programs, mentorship, and real-world tools.</p>            <div class="hero-buttons">              <a href="about.html" class="btn btn-primary btn-lg">Learn More About Us</a>              <a href="programs.html" class="btn btn-secondary btn-lg">Explore Programs</a>            </div>          </div>          <div class="hero-image">            <img src="images/sanjoseai-logo.png" alt="San Jose AI - Making AI Accessible" width="400" height="400" loading="eager" style="max-width: 80%;" class="logo-animate">          </div>        </div>      </div>    </section>    <!-- FEATURES -->    <section class="features section" aria-labelledby="features-title">      <div class="container">        <header class="section-header">          <h2 id="features-title" class="section-title">What We Do</h2>          <p class="section-subtitle">Our programs are designed to engage students and foster a love of learning in AI and technology</p>          <div class="section-divider"></div>        </header>        <div class="feature-grid stagger-children animate-in">          <article class="feature-card">            <div class="feature-icon">              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>            </div>            <h3 class="feature-title">AI Education Programs</h3>            <p class="feature-text">Structured courses covering machine learning fundamentals, neural networks, deep learning, and natural language processing for students of all levels.</p>          </article>          <article class="feature-card">            <div class="feature-icon">              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>            </div>            <h3 class="feature-title">Research &amp; Innovation</h3>            <p class="feature-text">Cutting-edge research in computer vision, NLP, geolocation, and AI ethics, with publications at top-tier conferences like ACM CHI, IEEE, and AIPR.</p>          </article>          <article class="feature-card">            <div class="feature-icon">              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20 M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>            </div>            <h3 class="feature-title">Books &amp; Publications</h3>            <p class="feature-text">Kid-friendly AI books including "Tessa Builds an AI Chatbot" and "Tessa Builds a Thinking Machine" introducing foundational AI concepts through storytelling.</p>          </article>          <article class="feature-card">            <div class="feature-icon">              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>            </div>            <h3 class="feature-title">App Development</h3>            <p class="feature-text">Real-world applications including OlympiadOS (11,000+ students) and ChessAnalysis.tech, providing free tools for education and skill development.</p>          </article>          <article class="feature-card">            <div class="feature-icon">              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>            </div>            <h3 class="feature-title">Community Building</h3>            <p class="feature-text">Multiple chapters across the US with mentorship programs, Science Bowl coaching, and hands-on STEM workshops for youth.</p>          </article>          <article class="feature-card">            <div class="feature-icon">              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>            </div>            <h3 class="feature-title">Interdisciplinary Learning</h3>            <p class="feature-text">Beyond AI - integrating chess, stock trading, economics, and science to show how AI applies across disciplines for real-world impact.</p>          </article>        </div>      </div>    </section>    <!-- STATS -->    <section class="stats section" aria-labelledby="stats-title">      <div class="container">        <h2 id="stats-title" class="visually-hidden">Our Impact</h2>        <div class="stats-grid stagger-children animate-in">          <div class="stat-item"><div class="stat-value" data-count="11000" data-suffix="+">11,000+</div><div class="stat-label">Students Impacted via OlympiadOS</div></div>          <div class="stat-item"><div class="stat-value" data-count="79000" data-suffix="+">79,000+</div><div class="stat-label">Problems Solved in First Month</div></div>          <div class="stat-item"><div class="stat-value" data-count="10" data-suffix="+">10+</div><div class="stat-label">Research Publications</div></div>          <div class="stat-item"><div class="stat-value" data-count="5" data-suffix="+">5+</div><div class="stat-label">Active Chapters Nationwide</div></div>        </div>      </div>    </section>    <!-- ABOUT -->    <section class="about section" aria-labelledby="about-title">      <div class="container">        <div class="about-grid">          <div class="about-content animate-in">            <h2 id="about-title" class="section-title text-left">About San Jose AI</h2>            <div class="section-divider section-divider-left"></div>            <p>San Jose AI is a registered non-profit organization dedicated to inspiring and educating students in Artificial Intelligence and Machine Learning, as well as other related disciplines.</p>            <p>With the goal of encouraging curiosity, critical thinking, and problem-solving skills, San Jose AI provides a variety of educational resources and programs for students of all ages, backgrounds, and abilities.</p>            <p>We believe that every student has the potential to become a leader in Artificial Intelligence, and we strive to help them develop the skills, knowledge, and confidence they need to succeed.</p>            <p>In addition to traditional AI topics, we emphasize interdisciplinary learning — exploring chess, stock trading, economics, and science to show how AI applies across domains for real-world impact.</p>            <a href="about.html" class="btn btn-primary mt-3">Read Our Full Story</a>          </div>          <div class="about-image animate-in">            <img src="images/about-illustration.svg" alt="Students collaborating on AI projects" width="500" height="400" loading="lazy">          </div>        </div>      </div>    </section>    <!-- TEAM PREVIEW -->    <section class="team team-section section-sm" aria-labelledby="team-preview-title">      <div class="container">        <header class="section-header">          <h2 id="team-preview-title" class="section-title">Meet Our Leadership</h2>          <p class="section-subtitle">Passionate students and mentors driving AI education forward</p>          <div class="section-divider"></div>        </header>        <div class="team-grid stagger-children animate-in">          <article class="team-card">            <div class="team-card-media"><img src="images/team/gowri.jpg" alt="Gowri Paliwal, President and Co-Founder" loading="lazy"></div>            <div class="team-card-body">              <h3 class="team-card-name">Gowri Paliwal</h3>              <p class="team-card-role">President &amp; Co-Founder</p>              <p class="team-card-bio">Loves STEM from chemistry to physics to coding to math. Competed in MOEMS, AMC 8/10/12, MATHCOUNTS, Science Bowl, ACSL, and USACO. I believe everyone has the potential to achieve greatness, and they just need to put their mind to it, and we are here to help everyone achieve that greatness.</p>            </div>          </article>          <article class="team-card">            <div class="team-card-media"><img src="images/team/pinak.jpg" alt="Pinak Paliwal, Co-Founder and VP of Technology" loading="lazy"></div>            <div class="team-card-body">              <h3 class="team-card-name">Pinak Paliwal</h3>              <p class="team-card-role">Co-Founder &amp; VP of Technology</p>              <p class="team-card-bio">Freshman at UC Berkeley M.E.T program (EECS + Business). Deeply invested in AI, computer vision, and NLP. Published research at ACM CHI, CMLDS, AIPR, IEEE. I feel that every single kid should understand how to program and how to critically think about difficult problems and how to solve them with technology.</p>            </div>          </article>          <article class="team-card">            <div class="team-card-media"><img src="images/team/mason.jpg" alt="Mason Han, VP of Curriculum" loading="lazy"></div>            <div class="team-card-body">              <h3 class="team-card-name">Mason Han</h3>              <p class="team-card-role">VP of Curriculum</p>              <p class="team-card-bio">Research experience in battery testing and materials science. Co-founded a workshop to bring hands-on STEM to younger students. Using SanJoseAI, I hope to show today's youth that STEM is more than a subject.</p>            </div>          </article>          <article class="team-card">            <div class="team-card-media"><img src="images/team/hank.jpg" alt="Ji Han (Hank) Hsu, Science Bowl Mentor" loading="lazy"></div>            <div class="team-card-body">              <h3 class="team-card-name">Ji Han (Hank) Hsu</h3>              <p class="team-card-role">Science Bowl Mentor</p>              <p class="team-card-bio">Freshman at Leland High School with passion for STEM. Participated in National Science Bowl, BmMT, and MOEMS. Coaching middle school Science Bowl team. Through SanJoseAI, I hope to promote STEM education and spark student interest.</p>            </div>          </article>        </div>        <div class="text-center mt-4">          <a href="team.html" class="btn btn-outline btn-lg">Meet the Full Team</a>        </div>      </div>    </section>    <!-- CTA -->    <section class="section section-light" aria-labelledby="cta-title">      <div class="container">        <div class="text-center mx-auto" style="max-width:700px;">          <h2 id="cta-title" class="section-title">Ready to Join Our Mission?</h2>          <p class="section-subtitle mx-auto mb-4">We're always looking for passionate students, mentors, and volunteers to help make AI education accessible to everyone.</p>          <div class="flex flex-wrap gap-2 justify-center">            <a href="join-us.html" class="btn btn-primary btn-lg">Join Our Team</a>            <a href="contact.html" class="btn btn-secondary btn-lg">Contact Us</a>          </div>        </div>      </div>    </section>    <div class="bio-overlay" id="bio-overlay">
-      <div class="bio-overlay-inner">
-        <button class="bio-overlay-back" id="bio-overlay-back">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-          Back
+      <nav class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
+          <li class="nav-item"><a class="nav-link" href="apps.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="join-us.html">Get involved</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <a class="btn btn-sm btn-primary header-cta" href="join-us.html">Join us <span aria-hidden="true">→</span></a>
+        <button class="search-trigger" type="button" aria-label="Search the site">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
         </button>
-        <div class="bio-overlay-header">
-          <img class="bio-overlay-avatar" id="bio-overlay-avatar" src="" alt="">
-          <div>
-            <h2 class="bio-overlay-name" id="bio-overlay-name"></h2>
-            <p class="bio-overlay-role" id="bio-overlay-role"></p>
+        <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M3 7h18M3 12h18M3 17h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay"></div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-header">
+      <a class="site-logo" href="index.html">
+        <img class="logo-img" src="images/sanjoseai-logo.png" alt="" width="36" height="36">
+        <span class="logo-text">San Jose AI</span>
+      </a>
+      <button class="mobile-nav-close" type="button" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="programs.html">Programs</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="upcoming-events.html">Upcoming events</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="research.html">Research</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="apps.html">Projects and tools</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="about.html">About</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="team.html">Our team</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="join-us.html">Get involved</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="books.html">Books</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="blog-ai.html">AI journal</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="blog-quantum.html">Quantum journal</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="search-overlay" id="search-overlay" role="dialog" aria-label="Search" aria-modal="true">
+    <div class="search-overlay-inner">
+      <button class="search-close" type="button" aria-label="Close search">&times;</button>
+      <form class="search-form" action="/search.html" method="get" role="search">
+        <label for="search-input" class="visually-hidden">Search the site</label>
+        <input type="search" id="search-input" name="q" placeholder="What are you looking for?" autocomplete="off">
+        <button type="submit" class="search-submit">Search</button>
+      </form>
+      <div class="search-quick-links" aria-live="polite">
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="apps.html">Projects and tools</a></li>
+          <li><a href="join-us.html">Get involved</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content" role="main">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="container home-hero-inner">
+        <div class="home-hero-copy">
+          <p class="eyebrow">501(c)(3) nonprofit · San Jose, California</p>
+          <h1 id="hero-title">AI belongs in <em>every classroom.</em></h1>
+          <p class="home-hero-lede">We connect young people with artificial intelligence through hands-on learning, original research, mentorship, and tools they can use in the real world.</p>
+          <div class="home-hero-actions">
+            <a class="btn btn-primary btn-lg" href="programs.html">Explore programs <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="research.html">See our research</a>
           </div>
         </div>
-        <p class="bio-overlay-text" id="bio-overlay-text"></p>
+        <div class="hero-visual" aria-label="A visualization of ideas connecting through research and learning">
+          <div class="visual-topline"><span>Learning in public</span><span>37°20′N</span></div>
+          <svg class="signal-graphic" viewBox="0 0 400 250" role="img" aria-labelledby="signal-title">
+            <title id="signal-title">A network of connected research and learning nodes</title>
+            <g fill="none">
+              <line x1="54" y1="174" x2="127" y2="99"></line>
+              <line x1="127" y1="99" x2="211" y2="137"></line>
+              <line x1="211" y1="137" x2="302" y2="74"></line>
+              <line x1="211" y1="137" x2="323" y2="191"></line>
+              <line x1="127" y1="99" x2="174" y2="42"></line>
+              <line x1="174" y1="42" x2="302" y2="74"></line>
+              <line x1="54" y1="174" x2="155" y2="207"></line>
+              <line x1="155" y1="207" x2="211" y2="137"></line>
+              <line x1="302" y1="74" x2="352" y2="129"></line>
+              <line x1="352" y1="129" x2="323" y2="191"></line>
+            </g>
+            <g>
+              <circle cx="54" cy="174" r="5"></circle>
+              <circle cx="127" cy="99" r="7"></circle>
+              <circle cx="174" cy="42" r="4"></circle>
+              <circle cx="211" cy="137" r="10"></circle>
+              <circle cx="302" cy="74" r="6"></circle>
+              <circle cx="352" cy="129" r="4"></circle>
+              <circle cx="323" cy="191" r="7"></circle>
+              <circle cx="155" cy="207" r="5"></circle>
+            </g>
+          </svg>
+          <div class="visual-caption"><span>Education<br>Research<br>Technology</span><strong>Knowledge is more powerful when it is shared.</strong></div>
+        </div>
       </div>
-    </div>  </main>  <!-- NEWSLETTER -->  <section class="newsletter" aria-labelledby="newsletter-title">    <div class="container">      <div class="newsletter-inner">        <div class="newsletter-content">          <h3 id="newsletter-title">Stay in the Loop</h3>          <p>Get notified about new programs, events, and AI insights.</p>        </div>        <form class="newsletter-form" action="#" method="POST" role="form" aria-label="Newsletter signup">          <label for="nl-email" class="visually-hidden">Email address</label>          <input type="email" id="nl-email" name="email" class="form-input" placeholder="your@email.com" required aria-required="true">          <button type="submit" class="btn btn-sm">Subscribe</button>        </form>      </div>    </div>  </section>  <footer class="footer" role="contentinfo">    <div class="container">      <div class="footer-grid">        <div class="footer-brand">          <a href="index.html" class="footer-logo" aria-label="San Jose AI - Home">            <img src="images/sanjoseai-logo.png" alt="" width="40" height="40">            <span>San Jose AI</span>          </a>          <p class="footer-text">Making AI accessible and beneficial for everyone. A 501(c)(3) nonprofit organization inspiring the next generation of AI leaders.</p>        </div>        <nav class="footer-nav" aria-label="Quick links">          <h3 class="footer-title">Quick Links</h3>          <ul class="footer-links">            <li><a href="about.html">About Us</a></li>            <li><a href="team.html">Meet Our Team</a></li>            <li><a href="research.html">Research Work</a></li>            <li><a href="books.html">Books</a></li>            <li><a href="apps.html">App Development</a></li>          </ul>        </nav>        <nav class="footer-nav" aria-label="Programs">          <h3 class="footer-title">Programs</h3>          <ul class="footer-links">            <li><a href="programs.html">All Programs</a></li>            <li><a href="upcoming-events.html">Upcoming Events</a></li>            <li><a href="ongoing-events.html">Ongoing Events</a></li>            <li><a href="past-events.html">Past Events</a></li>          </ul>        </nav>        <nav class="footer-nav" aria-label="Connect">          <h3 class="footer-title">Connect</h3>          <ul class="footer-links">            <li><a href="blog-ai.html">AI Blog</a></li>            <li><a href="blog-quantum.html">Quantum Computing Blog</a></li>            <li><a href="join-us.html">Join Us</a></li>            <li><a href="contact.html">Contact</a></li>            <li><a href="https://www.youtube.com/@SanJoseAI" target="_blank" rel="noopener noreferrer">YouTube Channel</a></li>          </ul>        </nav>      </div>      <div class="footer-bottom">        <p class="footer-copyright">&copy; <span class="current-year">2025</span> SanJoseAI. All rights reserved. 501(c)(3) Nonprofit</p>        <div class="footer-social">          <a href="https://www.youtube.com/@SanJoseAI" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.166 3.166 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.166 3.166 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.166 3.166 0 0 0 2.122 2.136C4.495 20.455 12 20.455 12 20.455s7.505 0 9.377-.505a3.166 3.166 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12 9.545 15.568z"/></svg>          </a>          <a href="https://forms.gle/61UrYA5ULLjyKCXu8" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Join Us Application Form">            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>          </a>          <a href="mailto:sanjoseai@gmail.com" class="social-link" aria-label="Email San Jose AI">            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>          </a>        </div>      </div>    </div>  </footer>  <button class="back-to-top" aria-label="Back to top">    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"></path></svg>  </button>  <script src="js/main.js" defer></script><script src="js/agent-widget.js" defer></script></body></html>
+    </section>
+
+    <section class="proof-strip" aria-label="Reported impact">
+      <div class="container">
+        <div class="proof-grid">
+          <div class="proof-item"><span class="proof-number">11,000+</span><span class="proof-description">students reached through OlympiadOS</span></div>
+          <div class="proof-item"><span class="proof-number">79,000+</span><span class="proof-description">problems solved in its first month</span></div>
+          <div class="proof-item"><span class="proof-number">10+</span><span class="proof-description">research publications and projects</span></div>
+          <div class="proof-item"><span class="proof-number">5+</span><span class="proof-description">active chapters nationwide</span></div>
+        </div>
+        <p class="proof-note">Figures reported by San Jose AI. Explore our <a href="apps.html">tools</a>, <a href="research.html">research</a>, and <a href="programs.html">programs</a>.</p>
+      </div>
+    </section>
+
+    <section class="home-section home-section--white" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">Built for people, not demos</p><h2 id="projects-title">Tools that put learning into practice.</h2></div>
+          <p>We build and share practical technology alongside our education work. Start with a platform, then explore how it was made.</p>
+        </div>
+        <div class="project-list">
+          <article class="project-row">
+            <span class="project-index">01 / EDUCATION</span>
+            <h3>OlympiadOS</h3>
+            <p>A free platform for students to practice math and science problems, track progress, and build confidence through regular study.</p>
+            <a class="text-link" href="https://olympiados.tech/" target="_blank" rel="noopener noreferrer">Open OlympiadOS</a>
+          </article>
+          <article class="project-row">
+            <span class="project-index">02 / CHESS</span>
+            <h3>ChessAnalysis.tech</h3>
+            <p>An online chess analysis tool that helps players review positions and learn from their games.</p>
+            <a class="text-link" href="https://chessanalysis.tech/" target="_blank" rel="noopener noreferrer">Open ChessAnalysis</a>
+          </article>
+          <article class="project-row">
+            <span class="project-index">03 / LEARNING</span>
+            <h3>Books for curious minds</h3>
+            <p>Story-led introductions to artificial intelligence, including the Tessa books on chatbots and thinking machines.</p>
+            <a class="text-link" href="books.html">Browse the books</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="research-title">
+      <div class="container research-feature">
+        <div class="research-aside">
+          <p class="section-kicker">Ideas, tested</p>
+          <h2 id="research-title">Research connected to the world outside the lab.</h2>
+          <p>Our work spans computer vision, language, geolocation, and human-centered technology. Read the publications and project details.</p>
+          <a class="text-link" href="research.html">Explore all research</a>
+        </div>
+        <div class="publication-list">
+          <article class="publication-item">
+            <a href="https://dl.acm.org/doi/10.1145/3613905.3649127" target="_blank" rel="noopener noreferrer">We Are Still Here: The Thámien Ohlone Augmented Reality Tour</a>
+            <p class="publication-meta">Augmented reality · ACM publication</p>
+          </article>
+          <article class="publication-item">
+            <a href="https://dl.acm.org/doi/abs/10.1145/3661725.3661729" target="_blank" rel="noopener noreferrer">Adversarial Analysis and Methods for Math Word Problems</a>
+            <p class="publication-meta">Natural language processing · ACM publication</p>
+          </article>
+          <article class="publication-item">
+            <a href="https://arxiv.org/abs/2404.12555" target="_blank" rel="noopener noreferrer">Sociotechnical Considerations for SLAM Anchors in Location-Based AR</a>
+            <p class="publication-meta">Spatial computing · Preprint</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--white" aria-labelledby="pathways-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">Find your starting point</p><h2 id="pathways-title">There’s a place for you here.</h2></div>
+          <p>Whether you want to learn, teach, research, or lend a hand, go straight to the next step that fits.</p>
+        </div>
+        <div class="pathway-grid">
+          <a class="pathway" href="programs.html"><span class="pathway-label">01 / Learn</span><h3>Students</h3><p>Find programs, practice, and upcoming sessions.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
+          <a class="pathway" href="programs.html"><span class="pathway-label">02 / Teach</span><h3>Educators</h3><p>Explore learning resources and ways to collaborate.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
+          <a class="pathway" href="research.html"><span class="pathway-label">03 / Explore</span><h3>Researchers</h3><p>Read our work and find areas of shared interest.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
+          <a class="pathway" href="join-us.html"><span class="pathway-label">04 / Contribute</span><h3>Volunteers</h3><p>See current opportunities to support our programs.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
+          <a class="pathway" href="contact.html"><span class="pathway-label">05 / Connect</span><h3>Partners</h3><p>Start a conversation about working together.</p><span class="pathway-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="story-title">
+      <div class="container story-layout">
+        <div>
+          <p class="section-kicker">What guides the work</p>
+          <h2 id="story-title">Technology should expand who gets to participate.</h2>
+          <p>San Jose AI is a nonprofit dedicated to inspiring and educating students in artificial intelligence and machine learning. We pair accessible programs with mentorship, research, and tools that make room for curiosity and practical problem-solving.</p>
+          <p>Our approach brings AI into conversation with subjects like science, mathematics, and chess—helping students connect new ideas to things they already care about.</p>
+          <a class="text-link" href="about.html">Read our story</a>
+        </div>
+        <ol class="story-principles">
+          <li><span>01</span><strong>Make learning accessible.</strong></li>
+          <li><span>02</span><strong>Build with curiosity and care.</strong></li>
+          <li><span>03</span><strong>Share what we learn.</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="home-section home-section--white" aria-labelledby="leadership-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">People behind the work</p><h2 id="leadership-title">A student-led community of learners and mentors.</h2></div>
+          <p>Meet a few of the people guiding our programs. Visit the team page for more biographies and leadership roles.</p>
+        </div>
+        <div class="leaders-grid">
+          <article class="leader-card">
+            <img src="images/team/gowri.jpg" alt="Gowri Paliwal" width="640" height="480" loading="lazy">
+            <h3>Gowri Paliwal</h3><p class="leader-role">President &amp; Co-Founder</p>
+            <p>Leads with a broad interest in STEM and a commitment to helping students find confidence in their abilities.</p>
+          </article>
+          <article class="leader-card">
+            <img src="images/team/pinak.jpg" alt="Pinak Paliwal" width="640" height="480" loading="lazy">
+            <h3>Pinak Paliwal</h3><p class="leader-role">Co-Founder &amp; VP of Technology</p>
+            <p>Works across AI, computer vision, and language technologies, with research spanning several academic venues.</p>
+          </article>
+          <article class="leader-card">
+            <img src="images/team/mason.jpg" alt="Mason Han" width="640" height="480" loading="lazy">
+            <h3>Mason Han</h3><p class="leader-role">VP of Curriculum</p>
+            <p>Brings research and hands-on STEM workshop experience to curriculum and student learning.</p>
+          </article>
+        </div>
+        <p class="mt-4"><a class="text-link" href="team.html">Meet the full team</a></p>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="next-step-title">
+      <div class="container">
+        <div class="home-cta">
+          <p class="section-kicker">Learn · collaborate · contribute</p>
+          <h2 id="next-step-title">Help make AI learning more open.</h2>
+          <p>Join a program, volunteer your time, or get in touch about a collaboration. We’ll help you find the right next step.</p>
+          <div class="home-hero-actions">
+            <a class="btn btn-primary btn-lg" href="join-us.html">Get involved <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="contact.html">Contact our team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="newsletter" aria-labelledby="newsletter-title">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-content">
+          <h3 id="newsletter-title">Stay in the loop</h3>
+          <p>Get notified about new programs, events, and AI insights.</p>
+        </div>
+        <form class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+          <label for="nl-email" class="visually-hidden">Email address</label>
+          <input type="email" id="nl-email" name="email" class="form-input" placeholder="you@example.com" autocomplete="email" required>
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo"><img src="images/sanjoseai-logo.png" alt="" width="40" height="40"><span>San Jose AI</span></a>
+          <p class="footer-text">A 501(c)(3) nonprofit making artificial intelligence accessible through education, research, and practical tools.</p>
+          <p class="footer-text"><a href="mailto:sanjoseai@gmail.com">sanjoseai@gmail.com</a></p>
+        </div>
+        <nav class="footer-nav" aria-label="Explore">
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="upcoming-events.html">Upcoming events</a></li>
+            <li><a href="ongoing-events.html">Ongoing events</a></li>
+            <li><a href="past-events.html">Past events</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Work">
+          <h3 class="footer-title">Our work</h3>
+          <ul class="footer-links">
+            <li><a href="research.html">Research</a></li>
+            <li><a href="apps.html">Projects and tools</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="blog-ai.html">AI journal</a></li>
+            <li><a href="blog-quantum.html">Quantum journal</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Organization">
+          <h3 class="footer-title">Organization</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About us</a></li>
+            <li><a href="team.html">Our team</a></li>
+            <li><a href="join-us.html">Get involved</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://www.youtube.com/@SanJoseAI" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; <span class="current-year">2026</span> San Jose AI. All rights reserved. 501(c)(3) nonprofit.</p>
+        <div class="footer-social">
+          <a href="https://www.youtube.com/@SanJoseAI" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="San Jose AI on YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.166 3.166 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.166 3.166 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.166 3.166 0 0 0 2.122 2.136C4.495 20.455 12 20.455 12 20.455s7.505 0 9.377-.505a3.166 3.166 0 0 0 2.122-2.136C24 15.93 24 12 23.498 6.186zM9.545 15.568V8.432L15.818 12 9.545 15.568z"></path></svg>
+          </a>
+          <a href="mailto:sanjoseai@gmail.com" class="social-link" aria-label="Email San Jose AI">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>
+  </button>
+  <script src="js/main.js" defer></script>
+  <script src="js/agent-widget.js" defer></script>
+</body>
+</html>
