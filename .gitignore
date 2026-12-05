@@ -11,3 +11,5 @@ public/
 
 # sensitive personal files, never commit
 proton-recovery-phrase*.pdf
+.vercel
+.env*

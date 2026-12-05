@@ -1081,6 +1081,25 @@ select {
     display: inline-flex;
   }
 
+  .project-row {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 0.4rem 1rem;
+    padding: 1.25rem 0;
+  }
+
+  .project-row h3 {
+    grid-column: 2;
+  }
+
+  .project-row p,
+  .project-row .text-link {
+    grid-column: 2;
+  }
+
+  .project-row .text-link {
+    margin-top: 0.25rem;
+  }
+
   .home-hero-inner {
     grid-template-columns: minmax(0, 1fr) minmax(270px, 0.8fr);
     gap: 2rem;
@@ -1149,25 +1168,6 @@ select {
 
   .section-heading p {
     margin-left: 0;
-  }
-
-  .project-row {
-    grid-template-columns: 42px minmax(0, 1fr);
-    gap: 0.4rem 1rem;
-    padding: 1.25rem 0;
-  }
-
-  .project-row h3 {
-    grid-column: 2;
-  }
-
-  .project-row p,
-  .project-row .text-link {
-    grid-column: 2;
-  }
-
-  .project-row .text-link {
-    margin-top: 0.25rem;
   }
 
   .research-aside {
