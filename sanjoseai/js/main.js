@@ -70,20 +70,32 @@
 
   /* ===== MOBILE NAV ===== */
   if (navToggle && mobileNav && mobileOverlay) {
-    navToggle.addEventListener('click', function() {
-      const isOpen = mobileNav.classList.toggle('open');
-      mobileOverlay.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-      navToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
-      body.style.overflow = isOpen ? 'hidden' : '';
-    });
-    mobileOverlay.addEventListener('click', function() {
+    let mobileFocusTrapInstalled = false;
+    function closeMobileNav() {
       mobileNav.classList.remove('open');
       mobileOverlay.classList.remove('open');
       navToggle.setAttribute('aria-expanded', 'false');
       navToggle.setAttribute('aria-label', 'Open navigation menu');
       body.style.overflow = '';
+      navToggle.focus();
+    }
+    navToggle.addEventListener('click', function() {
+      if (mobileNav.classList.contains('open')) {
+        closeMobileNav();
+        return;
+      }
+      mobileNav.classList.add('open');
+      mobileOverlay.classList.add('open');
+      navToggle.setAttribute('aria-expanded', 'true');
+      navToggle.setAttribute('aria-label', 'Close navigation menu');
+      body.style.overflow = 'hidden';
+      if (!mobileFocusTrapInstalled) {
+        trapFocus(mobileNav);
+        mobileFocusTrapInstalled = true;
+      }
+      if (mobileClose) mobileClose.focus();
     });
+    mobileOverlay.addEventListener('click', closeMobileNav);
     /* Mobile dropdowns */
     delegate(mobileNav, '.mobile-nav-link[aria-haspopup="true"]', 'click', function(e) {
       e.preventDefault();
@@ -97,22 +109,11 @@
       dropdown.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(!isOpen));
     });
-    if (mobileClose) {
-      mobileClose.addEventListener('click', function() {
-        mobileNav.classList.remove('open');
-        mobileOverlay.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
-        navToggle.setAttribute('aria-label', 'Open navigation menu');
-        body.style.overflow = '';
-      });
-    }
+    if (mobileClose) mobileClose.addEventListener('click', closeMobileNav);
     /* Escape key */
     doc.addEventListener('keydown', function(e) {
       if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
-        mobileNav.classList.remove('open');
-        mobileOverlay.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
-        body.style.overflow = '';
+        closeMobileNav();
       }
     });
   }
