@@ -354,6 +354,8 @@ ul, ol { margin: 0; padding: 0; }
 .editorial-row h3 { margin-bottom: 0.2rem; font-size: 1.5rem; }
 .editorial-row p { margin: 0; color: var(--muted); font-size: 0.86rem; }
 .editorial-row > .text-link { justify-self: end; }
+.editorial-book-copy { display: grid; grid-template-columns: 78px minmax(0, 1fr); align-items: center; gap: 1.2rem; }
+.editorial-book-cover { display: block; width: 78px; height: auto; background: var(--surface-alt); }
 .home-research { background: var(--surface-alt); }
 .research-feature { display: grid; grid-template-columns: minmax(240px, 0.68fr) minmax(0, 1.32fr); gap: clamp(2.5rem, 7vw, 7rem); }
 .research-aside { max-width: 420px; }
@@ -660,6 +662,8 @@ ul, ol { margin: 0; padding: 0; }
   .education-archive > a b { grid-column: 2; grid-row: 1 / span 2; }
   .editorial-row { grid-template-columns: 54px 1fr; gap: 0.5rem 1rem; }
   .editorial-row > .text-link { grid-column: 2; justify-self: start; }
+  .editorial-book-copy { grid-template-columns: 60px minmax(0, 1fr); gap: 0.8rem; }
+  .editorial-book-cover { width: 60px; }
   .publication-item { grid-template-columns: 1fr; gap: 0.35rem; }
   .people-list li { grid-template-columns: 1fr; }
   .home-cta-inner { grid-template-columns: 1fr; }
